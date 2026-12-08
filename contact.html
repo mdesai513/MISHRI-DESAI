@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | ÉLÉGANCE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ÉLÉGANCE<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-btn">Register</a>
+    </nav>
+    <div class="header-right">
+        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </div>
+</header>
+
+<section class="page-banner">
+    <h1>Contact Us</h1>
+    <p>We Would Love To Hear From You</p>
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>Have questions about our fashion collection?</p>
+        <p>✉ Email: elegance@example.com</p>
+        <p>☎ Phone: +91 98765 43210</p>
+        <p>⌖ Location: India</p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send Us A Message</h2>
+
+        <form onsubmit="contactUser(event)">
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email"
+            required>
+
+            <p class="error-message" id="contactEmailError"></p>
+
+            <input type="text" placeholder="Subject" required>
+
+            <textarea placeholder="Write Your Message..."
+            rows="5" required></textarea>
+
+            <button class="btn" type="submit">SEND MESSAGE</button>
+        </form>
+    </div>
+
+</section>
+
+<footer>
+    <h2>ÉLÉGANCE.</h2>
+    <p>Style is a way to express yourself.</p>
+    <p class="copyright">© 2026 ÉLÉGANCE. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | ÉLÉGANCE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ÉLÉGANCE<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html" class="nav-btn">Register</a>
+    </nav>
+    <div class="header-right">
+        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </div>
+</header>
+
+<section class="auth-section">
+    <div class="auth-box">
+
+        <h1>Welcome Back!</h1>
+        <p>Login To Your ÉLÉGANCE Account</p>
+
+        <form onsubmit="loginUser(event)" novalidate>
+
+            <label>Email Address</label>
+            <input type="email" id="loginEmail"
+            placeholder="Enter Your Email">
+
+            <small class="error-message" id="loginEmailError"></small>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword"
+            placeholder="Enter Your Password">
+
+            <small class="error-message" id="loginPasswordError"></small>
+
+            <button type="submit" class="btn auth-btn">
+                LOGIN
+            </button>
+
+        </form>
+
+        <p class="auth-bottom">
+            Don't Have An Account?
+            <a href="register.html">Create Account</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <h2>ÉLÉGANCE.</h2>
+    <p class="copyright">© 2026 ÉLÉGANCE. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

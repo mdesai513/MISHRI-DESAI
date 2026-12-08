@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | ÉLÉGANCE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ÉLÉGANCE<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-btn active">Register</a>
+    </nav>
+    <div class="header-right">
+        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </div>
+</header>
+
+<section class="auth-section">
+    <div class="auth-box">
+
+        <h1>Create Account</h1>
+        <p>Join The ÉLÉGANCE Fashion Family</p>
+
+        <form onsubmit="registerUser(event)" novalidate>
+
+            <label>Full Name</label>
+            <input type="text" id="regName" placeholder="Enter Your Name">
+            <small class="error-message" id="nameError"></small>
+
+            <label>Email Address</label>
+            <input type="email" id="regEmail" placeholder="Enter Your Email">
+            <small class="error-message" id="emailError"></small>
+
+            <label>Phone Number</label>
+            <input type="tel" id="regPhone" placeholder="Enter Phone Number">
+            <small class="error-message" id="phoneError"></small>
+
+            <label>Password</label>
+            <input type="password" id="regPassword" placeholder="Create Password">
+            <small class="error-message" id="passwordError"></small>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+            <small class="error-message" id="confirmError"></small>
+
+            <button type="submit" class="btn auth-btn">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <p class="auth-bottom">
+            Already Have An Account?
+            <a href="login.html">Login Here</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <h2>ÉLÉGANCE.</h2>
+    <p class="copyright">© 2026 ÉLÉGANCE. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

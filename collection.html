@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collection | ÉLÉGANCE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ÉLÉGANCE<span>.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html" class="active">Collection</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-btn">Register</a>
+    </nav>
+    <div class="header-right">
+        <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </div>
+</header>
+
+<section class="page-banner">
+    <h1>Our Collection</h1>
+    <p>Discover Your Favourite Fashion Styles</p>
+</section>
+
+<section class="products">
+    <h2>Latest Fashion</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Pink Dress">
+            <div class="product-info">
+                <h3>Elegant Pink Dress</h3>
+                <p>₹1,499</p>
+                <button onclick="addToCart('Elegant Pink Dress')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Casual Outfit">
+            <div class="product-info">
+                <h3>Casual Fashion Outfit</h3>
+                <p>₹1,299</p>
+                <button onclick="addToCart('Casual Fashion Outfit')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=600" alt="Party Dress">
+            <div class="product-info">
+                <h3>Party Wear Dress</h3>
+                <p>₹1,999</p>
+                <button onclick="addToCart('Party Wear Dress')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600" alt="Summer Dress">
+            <div class="product-info">
+                <h3>Summer Dress</h3>
+                <p>₹999</p>
+                <button onclick="addToCart('Summer Dress')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=600" alt="Trendy Outfit">
+            <div class="product-info">
+                <h3>Trendy Outfit</h3>
+                <p>₹1,599</p>
+                <button onclick="addToCart('Trendy Outfit')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=600" alt="Premium Dress">
+            <div class="product-info">
+                <h3>Premium Dress</h3>
+                <p>₹2,199</p>
+                <button onclick="addToCart('Premium Dress')">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>ÉLÉGANCE.</h2>
+    <p>Style is a way to express yourself.</p>
+    <p class="copyright">© 2026 ÉLÉGANCE. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
